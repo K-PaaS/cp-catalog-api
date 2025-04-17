@@ -3,16 +3,16 @@
 <table>
 <thead>
   <tr>
-    <th>플랫폼</th>
-    <th><a href="https://github.com/K-PaaS/cp-deployment">컨테이너 플랫폼</a></th>
-    <th>&nbsp;&nbsp;&nbsp;<a href="https://github.com/K-PaaS/sidecar-deployment.git">사이드카</a>&nbsp;&nbsp;&nbsp;</th>
+    <th style="text-align:center;width=100;">플랫폼</th>
+    <th style="text-align:center;width=250;"><a href="https://github.com/K-PaaS/cp-deployment">컨테이너 플랫폼</a></th>
+    <th style="text-align:center;width=250;">&nbsp;&nbsp;&nbsp;<a href="https://github.com/K-PaaS/sidecar-deployment.git">사이드카</a>&nbsp;&nbsp;&nbsp;</th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td align="center">포털</td>
     <td align="center"><a href="https://github.com/K-PaaS/cp-portal-release">CP 포털</a></td>
-    <td align="center">-</td>
+    <td align="center"><a href="https://github.com/K-PaaS/sidecar-deployment/tree/master/install-scripts/portal">사이드카 포털</a></td>
   </tr>
   <tr>
     <td rowspan="8">Component <br>/서비스</td>
@@ -36,7 +36,7 @@
     <td align="center"></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/K-PaaS/cp-catalog-api">🚩Catalog API</a></td>
+    <td align="center"><a href="https://github.com/K-PaaS/cp-catalog-api">🚩 Catalog API</a></td>
     <td align="center"></td>
   </tr>
   <tr>
@@ -48,9 +48,9 @@
     <td align="center"></td>
   </tr>
 </tbody></table>
-
 <i>🚩 You are here.</i>
 
+<br>
 <br>
 
 ## K-PaaS 컨테이너 플랫폼 Catalog API
@@ -87,15 +87,16 @@ K-PaaS 컨테이너 플랫폼 Catalog API의 개발 환경은 다음과 같습�
 
 | Situation                   | Version |
 |-----------------------------| ------- |
-| go                          | 1.21    |
-| helm                        | v3.13.3 |
-| gofiber/fiber               | v2.52.5 |
+| go                          | 1.24    |
+| helm                        | v3.17.2 |
+| gofiber/fiber               | v2.52.6 |
 | gofiber/contrib/jwt         | v1.0.10 |
-| gofiber/contrib/fiberi18n   | v2.0.2  |
-| gofiber/swagger             | v1.0.0  |
+| gofiber/contrib/fiberi18n   | v2.0.5  |
+| gofiber/swagger             | v1.1.1  |
 | hashicorp/vault-client-go   | v0.4.3  |
-| k8s.io/kubectl              | v0.29.2 |
-| spf13/viper                 | v1.18.2 |
+| k8s.io/kubectl              | v0.32.3 |
+| k8s.io/apimachinery         | v0.32.3 |
+| spf13/viper                 | v1.20.0 |
 
 <br>
 
