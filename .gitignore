@@ -14,5 +14,6 @@ bin
 
 # vim swap file
 *.swp
+*.imi
+.idea/
 
-.idea
