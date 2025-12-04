@@ -2,8 +2,6 @@ module go-api
 
 go 1.24.0
 
-toolchain go1.24.9
-
 require (
 	github.com/Masterminds/semver/v3 v3.3.1
 	github.com/gofiber/contrib/fiberi18n/v2 v2.0.5
