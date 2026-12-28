@@ -5,6 +5,7 @@ import (
 	"github.com/spf13/viper"
 	"helm.sh/helm/v3/pkg/repo"
 	"os"
+	"strings"
 )
 
 var Env *envConfigs
@@ -44,6 +45,10 @@ func loadEnvVariables() (config *envConfigs) {
 	}
 	if err := viper.Unmarshal(&config); err != nil {
 		log.Fatal(err)
+	}
+	config.JwtSecret = os.Getenv("JWT_SECRET")
+	if strings.TrimSpace(config.JwtSecret) == "" {
+		log.Fatal("JWT_SECRET is required")
 	}
 	return
 }
